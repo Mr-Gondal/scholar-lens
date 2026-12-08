@@ -2818,8 +2818,8 @@ def build_app() -> tuple[gr.Blocks, gr.themes.Base]:
             with gr.Tabs(selected="ask") as app_tabs:
                 with gr.Tab("💬  Ask", id="ask"):
                     gr.Markdown(
-                        f"Ask a research question. Scholar Lens searches **OpenAlex, "
-                        f"Crossref, arXiv, and PubMed**, then **{MODEL_DISPLAY_NAME}** "
+                        f"Ask a research question. Scholar Lens searches **Semantic Scholar, "
+                        f"OpenAlex, Crossref, arXiv, and PubMed**, then **{MODEL_DISPLAY_NAME}** "
                         f"writes a synthesized, **cited** answer grounded only in the "
                         f"retrieved abstracts.",
                         elem_classes=["ask-intro"],
